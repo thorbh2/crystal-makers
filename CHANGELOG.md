@@ -5,3 +5,4 @@
 - 2023-10-01: add events for tracking
 - 2023-10-02: add initial project scaffold
 - 2023-10-02: clean up unused imports
+- 2023-10-02: add security notes
