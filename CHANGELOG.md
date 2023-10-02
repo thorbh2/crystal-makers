@@ -3,3 +3,4 @@
 - 2023-09-29: reduce contract size
 - 2023-10-01: tweak gas limits in config
 - 2023-10-01: add events for tracking
+- 2023-10-02: add initial project scaffold
