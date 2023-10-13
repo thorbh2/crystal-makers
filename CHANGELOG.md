@@ -7,3 +7,4 @@
 - 2023-10-02: clean up unused imports
 - 2023-10-02: add security notes
 - 2023-10-13: add collection config
+- 2023-10-13: optimize tokenURI loop
