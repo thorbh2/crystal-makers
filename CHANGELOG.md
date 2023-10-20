@@ -10,3 +10,4 @@
 - 2023-10-13: optimize tokenURI loop
 - 2023-10-14: reduce contract size
 - 2023-10-14: style landing page
+- 2023-10-20: add collection config
